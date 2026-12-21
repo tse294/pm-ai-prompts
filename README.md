@@ -2,7 +2,7 @@
 
 ![The PM AI Workflow Kit](cover.png)
 
-10 tested prompts that turn ChatGPT, Claude or Gemini into a useful product co-pilot. Each one is built around a real moment in a PM's week, tells the AI to ask before guessing, and comes with a quick quality check so you know when the answer is good enough to share.
+10 AI prompts for the work product managers do every week: framing problems, writing specs, prioritizing and keeping stakeholders informed. They work with ChatGPT, Claude or Gemini. Several prompts ask the AI to check with you before guessing, and each one ends with a quick check so you know whether the answer is ready to share.
 
 These 10 prompts are a free sample of **[The PM AI Workflow Kit](https://tsephan.gumroad.com/l/argkzd)** (40 prompts, 8 workflows, 3 ready-made chains and a quality checklist).
 
@@ -25,7 +25,7 @@ These 10 prompts are a free sample of **[The PM AI Workflow Kit](https://tsephan
 
 ## Start here: your Context Card
 
-Fill this in once and paste it at the top of any chat before you use a prompt. It is the single biggest jump in answer quality you will get.
+Fill this in once and paste it at the top of any chat before you use a prompt. Answers get much more specific once the AI knows your product.
 
 ```
 PRODUCT CONTEXT (read this before answering)
